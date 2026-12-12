@@ -1,4 +1,5 @@
 public class Student {
+    // student data (private: accessible only through methods)
     private String name;
     private int id;
     private String major;
@@ -14,6 +15,7 @@ public class Student {
     }
 
     public void addCredits(int c) {
+        // credits can only increase by a positive number
         if (c > 0) {
             credits = credits + c;
         } else {
@@ -22,6 +24,7 @@ public class Student {
     }
 
     public void updateGPA(double newGPA) {
+        // GPA must be in the range 0.0 - 4.0
         if (newGPA >= 0.0 && newGPA <= 4.0) {
             gpa = newGPA;
         } else {
@@ -46,6 +49,7 @@ public class Student {
     }
 
     public boolean isHonors() {
+        // honors student has GPA 3.5 or higher
         return gpa >= 3.5;
     }
 
