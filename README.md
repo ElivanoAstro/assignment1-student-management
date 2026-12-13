@@ -38,7 +38,7 @@ The `Course` class stores three private fields: `courseName`, `instructor`, and 
 - `getTopStudent(Student[] arr)` returns the student with the highest GPA.
 - `countHonors(Student[] arr)` counts the students with a GPA of 3.5 or higher.
 - `totalCredits(Student[] arr)` returns the sum of the credits of all students.
-- 
+
 ## C. Instructions to Compile and Run
 Open a terminal in the `src` folder and run:
 
